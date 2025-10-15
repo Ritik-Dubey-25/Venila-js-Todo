@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#parent{
+    width: 60vmax;
+    padding: 2vmax;
+    margin: auto;
+    min-height: 100vh;
+    max-height: fit-content;
+}
+
+.heading{
+    text-align: center;
+    font-size: 50px;
+    text-transform: capitalize;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#form{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    width: 100%;
+ 
+    gap:10px;
+  
+    height: 6vmax;
+    border-radius: 10px;
+}
+
+#form #input {
+
+    padding:10px;
+    width: 75%;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+#add{
+    padding: 8px 15px; 
+    border-radius: 5px; 
+    height: 50px;
+    font-size: 18px;
+    background-color: rgb(27, 97, 27);
+    color : white;
+    border: 1px solid white;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    padding-top:10px;
+    gap:10px
+}
+
+ul li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   width: 100%;
+    margin: auto;
+    padding: 10px;
+    list-style: none;
+    border-radius: 5px;
+      background-color: whitesmoke;
+}
+ul li p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dlt{
+    padding: 8px 16px; 
+    border-radius: 50px; 
+    height: 40px;
+    font-size: 18px;
+    background-color: rgb(195, 21, 21);
+    color : white;
+    border: 1px solid white;
+    text-transform: capitalize;
+    
+}
+
+#list{
+    /* display: none; */
+}
+
+
